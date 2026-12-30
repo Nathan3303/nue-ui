@@ -22,6 +22,14 @@ demo-preview=./url.vue
 demo-preview=./size.vue
 :::
 
+### 圆形头像
+
+头像默认使用主题的圆角。设置 `rounded` 后，头像及其内部的图片都会显示为圆形。
+
+::: preview
+demo-preview=./rounded.vue
+:::
+
 ### 图标
 
 通过属性 `icon` 设置头像的图标，该属性接受一个 `string` 类型的值。
@@ -74,7 +82,7 @@ demo-preview=./fit.vue
 | `size`    | `string`                                                   | -       | 尺寸，接受 CSS 宽度/高度值            |
 | `title`   | `string`                                                   | -       | 标题（原生 title 属性）               |
 | `fit`     | `'fill' \| 'cover' \| 'contain' \| 'none' \| 'scale-down'` | -       | 图片填充方式                          |
-| `rounded` | `boolean`                                                  | `false` | 是否圆角                              |
+| `rounded` | `boolean`                                                  | `false` | 是否显示为圆形                        |
 | `alt`     | `string`                                                   | -       | 图片替代文本，无图/坏图时作首字母回退 |
 | `theme`   | `string \| string[] \| Record<string, boolean>`            | -       | 主题样式（继承自 GlobalProps）        |
 

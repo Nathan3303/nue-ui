@@ -26,6 +26,7 @@
     }
 }
 
+.nue-avatar.nue-avatar--rounded,
 .nue-avatar.nue-avatar--round {
     border-radius: 9999px;
 
